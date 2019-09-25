@@ -14,6 +14,8 @@ Naming of all modules, classes, methods, functions, attributes, variables and ex
 
 Linters can help, but these are easy rules to remember and should not conflict with `black` conventions.
 
+The main exception to these rules is Qt-specific GUI modules, which should follow [Qt naming convention](https://wiki.qt.io/Qt_Coding_Style#Declaring_variables).
+
 # Coverage and tests
 We run CI through [AppVeyor](https://ci.appveyor.com/project/talmo/sleap).
 
