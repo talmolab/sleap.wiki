@@ -17,4 +17,4 @@ Linters can help, but these are easy rules to remember and should not conflict w
 # Coverage and tests
 We run CI through [AppVeyor](https://ci.appveyor.com/project/talmo/sleap).
 
-We use [Coveralls](https://coveralls.io/) with [coveralls-python](https://coverage.readthedocs.io/en/latest/) and [coverage.py](https://coverage.readthedocs.io/en/latest/) integration for coverage reporting.
+We use [Coveralls](https://coveralls.io/) with [coveralls-python](https://coveralls-python.readthedocs.io/en/latest/) and [coverage.py](https://coverage.readthedocs.io/en/latest/) integration for coverage reporting.
