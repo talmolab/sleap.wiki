@@ -25,7 +25,7 @@ The package `.tar.bz2` file should be relatively large (~200MB). If it's fairly 
 
 ## Windows
 
-We've had problems with conda-build 3.18 on Windows, so if this doesn't work, try using conda-build 3.17 (that's what AppVeyor is set to use). These issues are related to the fact that we're using pip to install packages that we want included within the conda package. See [issue #156](https://github.com/murthylab/sleap/issues/156).
+We've had problems with conda-build 3.18 on Windows, so if this doesn't work, try using conda-build 3.17 (that's what AppVeyor is set to use [here](https://github.com/murthylab/sleap/blob/4470f9a51e0228e92a112b2c18e617297de3fdaf/appveyor.yml#L35)). These issues are related to the fact that we're using pip to install packages that we want included within the conda package. See [issue #156](https://github.com/murthylab/sleap/issues/156).
 
 ## Mac
 
