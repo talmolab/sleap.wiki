@@ -30,3 +30,5 @@ We've had problems with conda-build 3.18 on Windows, so if this doesn't work, tr
 ## Mac
 
 We've similarly had problems on MacOS X when conda tries to re-link some packages installed by pip. Specifically, it was failing to re-link Pillow, which was installed by pip as an imgaug dependency. The solution was to add Pillow to the list of conda dependencies so it wouldn't be installed by pip.
+
+The build process is *very* slow (e.g., over 3 hours).
