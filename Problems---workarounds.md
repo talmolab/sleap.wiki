@@ -17,3 +17,8 @@ We've had problems with some of the packages on Conda-Forge, so you should make 
 ```
 conda create -n sleap_env -c defaults -c sleap sleap python=3.6 -y
 ```
+
+If this still doesn't work (because your default conda channel isn't right), then try:
+```
+conda config --add channels https://repo.anaconda.com/pkgs/main
+```
