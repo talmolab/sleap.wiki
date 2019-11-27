@@ -19,6 +19,14 @@ anaconda upload --force D:\Anaconda3\conda-bld\win-64\sleap-0.1.1-py36_1.tar.bz2
 
 You can confirm that the file is available (and check download statistics) [here](https://anaconda.org/sleap/sleap).
 
+# Modifying dependencies
+
+There are six files which control different aspects of our dependencies:
+
+`environment.yml` is used by conda, `requirements.txt` is used by pip and setuptools (which creates the `sleap-label`, `sleap-train` and `sleap-track` entry-points), and `dev_requirements.txt` is used by pip for installing developer dependencies (e.g., `pytest`).
+
+The files within the `.conda/` directory control how the conda package is *built*. The dependencies which can be downloaded from conda alongside the `sleap` conda package must be specified in `meta.yaml`. Anything that we need to install with `pip` *inside* the conda package should be specified in `build.sh` (for Linux/MacOS X) and `bld.bat` (for Windows).
+
 # Known Issues
 
 The package `.tar.bz2` file should be relatively large (~200MB). If it's fairly small, the pip packages weren't included. The conda build script (`.conda/build.bat` on Windows, `.conda/build.sh` on Linux/Mac) is supposed to care of this, but it's a bit hacky so it's possible this may break (especially on newer versions of conda-build).
