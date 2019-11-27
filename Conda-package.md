@@ -7,7 +7,7 @@ set GIT_DESCRIBE_TAG=v<X>.<Y>.<Z>
 set GIT_DESCRIBE_NUMBER=1
 conda build .conda
 ```
-(replace `<X>.<Y>.<Z>` with the appropriate version number)
+(replace `<X>.<Y>.<Z>` with the appropriate version number. If you're using a unix-like shell, you may need `export` instead of `set`.)
 
 If the build is successful, conda-build will print a file path such as `D:\Anaconda3\conda-bld\win-64\sleap-0.1.1-py36_1.tar.bz2`. You can upload the package to conda by running:
 
