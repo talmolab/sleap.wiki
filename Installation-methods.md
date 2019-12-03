@@ -24,7 +24,7 @@ You'll get a conda environment named `sleap_dev` from which you can run `python 
 On Windows you'll need to use conda to install `tensorflow-gpu` and `Shapely`:
 
 ```
-conda env create -n sleap_env python=3.6 tensorflow-gpu=1.13 Shapely
+conda env create -n sleap_env python=3.6 tensorflow-gpu=2 Shapely
 conda activate sleap_env
 ```
 
