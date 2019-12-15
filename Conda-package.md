@@ -19,6 +19,12 @@ anaconda upload --force D:\Anaconda3\conda-bld\win-64\sleap-0.1.1-py36_1.tar.bz2
 
 You can confirm that the file is available (and check download statistics) [here](https://anaconda.org/sleap/sleap).
 
+There's also a recipe in `.conda-cpu/` to make a version of the package with `tensorflow` rather than `tensorflow-gpu`. The build recipe applies a patch to modify the requirements before building (this patch may need to be revised if we modify the files it patches). Build this package by running:
+
+```
+conda build .conda-cpu
+```
+
 # Modifying dependencies
 
 There are six files which control different aspects of our dependencies:
