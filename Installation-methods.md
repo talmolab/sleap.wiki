@@ -55,3 +55,11 @@ pip install git+https://github.com/murthylab/sleap.git@develop
 ```
 
 Either way, you'll end up with a `sleap_env` conda environment from which you can run `sleap-label`.
+
+# Pip install from (test) PyPi
+
+```
+conda env create -n sleap_env python=3.6
+conda activate sleap_env
+pip install --extra-index-url https://test.pypi.org/simple/ sleap
+```
