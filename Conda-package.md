@@ -27,11 +27,7 @@ conda build .conda-cpu
 
 # Modifying dependencies
 
-There are six files which control different aspects of our dependencies:
-
-`environment.yml` is used by conda, `requirements.txt` is used by pip and setuptools (which creates the `sleap-label`, `sleap-train` and `sleap-track` entry-points), and `dev_requirements.txt` is used by pip for installing developer dependencies (e.g., `pytest`).
-
-The files within the `.conda/` directory control how the conda package is *built*. The dependencies which can be downloaded from conda alongside the `sleap` conda package must be specified in `meta.yaml`. Anything that we need to install with `pip` *inside* the conda package should be specified in `build.sh` (for Linux/MacOS X) and `bld.bat` (for Windows).
+See [[this page|Adding dependencies]] for more information about adding dependencies to the package.
 
 # Known Issues
 
