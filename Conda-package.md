@@ -33,6 +33,10 @@ See [[this page|Adding dependencies]] for more information about adding dependen
 
 The package `.tar.bz2` file should be relatively large (~200MB). If it's fairly small, the pip packages weren't included. The conda build script (`.conda/build.bat` on Windows, `.conda/build.sh` on Linux/Mac) is supposed to care of this, but it's a bit hacky so it's possible this may break (especially on newer versions of conda-build).
 
+## Anaconda
+
+There's a [storage limit](https://anaconda.org/sleap/settings/storage) on Anaconda Cloud. If upload fails you may need to remove some older versions of the package.
+
 ## Windows
 
 We've had problems with conda-build 3.18 on Windows, so if this doesn't work, try using conda-build 3.17 (that's what AppVeyor is set to use [here](https://github.com/murthylab/sleap/blob/4470f9a51e0228e92a112b2c18e617297de3fdaf/appveyor.yml#L35)). These issues are related to the fact that we're using pip to install packages that we want included within the conda package. See [issue #156](https://github.com/murthylab/sleap/issues/156).
