@@ -3,8 +3,8 @@
 We use AppVeyor to
 
 - run tests (including coverage reports sent to Coveralls)
-- build and upload wheel to PyPI (on **tagged** commits, i.e., releases)
-- build and upload conda package to anaconda (on **tagged** commits, i.e., releases)
+- build and upload wheel to [PyPI](https://pypi.org/project/sleap/) (on **tagged** commits, i.e., releases)
+- build and upload conda package to [Anaconda Cloud](https://anaconda.org/sleap/sleap) (on **tagged** commits, i.e., releases)
 - build and upload docs to github pages (on every commit to **master** branch)
 
 Currently we just run a Windows instance on AppVeyor.
